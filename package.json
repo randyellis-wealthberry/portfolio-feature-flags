@@ -1,0 +1,25 @@
+{
+  "name": "portfolio-feature-flags",
+  "version": "1.0.0",
+  "description": "Lightweight feature flag system for portfolio projects using Vercel",
+  "main": "lib/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "feature-flags",
+    "vercel",
+    "nextjs",
+    "portfolio"
+  ],
+  "author": "Randy Ellis",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "next": "^13.0.0 || ^14.0.0 || ^15.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
